@@ -1,0 +1,33 @@
+.second{
+    /* display: none; */
+    /* visibility: hidden; */
+}
+header{
+    color: white;
+    height: 300px;
+    background-image: url('hero.png');
+    /* background-size: cover; */
+    background-size: ;
+}
+h3{
+    font-size: 30px;
+    text-decoration: underline;
+    font-family: 'Trebuchet MS', 'Lucida Sans Unicode', 'Lucida Grande', 'Lucida Sans', Arial, sans-serif;
+}
+.blog{
+    margin: 20px;
+    border: 10px solid rgba(8, 207, 11, 0.34);
+    box-shadow: 8px 10px 18px blueviolet;
+}
+.incident{
+    border: 2px solid pink;
+    border-radius: 10px;
+    font-style: italic;
+    font-weight: bold;
+    /* height: 200px;
+    display: block; */
+    margin: 30px;
+    padding: 20px;
+    display: inline-block;
+    color: turquoise;
+}

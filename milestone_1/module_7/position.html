@@ -1,0 +1,72 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>CSS Position</title>
+    <style>
+        img{
+            width: 100px;
+        }
+        .box{
+            border: 2px dotted palegreen;
+            width: 300px;
+        }
+        .avatar{
+            /* relative mane holo shee nijer position charbe na, ami take jedite e ney na keno*/
+            position: relative;
+            top: -20px;
+        }
+        .laravel{
+            position: absolute;
+            top: 50px;
+            left: 200px;
+        }
+        .damy{
+            border: 1px solid aqua;
+            width: 100px;
+            height: 200px;
+        }
+        .php{
+            /* position: sticky;
+            top: 0px; */
+            position: fixed;
+            top: 10px;
+            left: 250px;
+        }
+        .bamy{
+            border: 1px solid blue;
+            width: 200px;
+            height: 250px;
+        }
+    </style>
+</head>
+<body>
+    <!-- 5 value of position -> static, relative, absolute, sticky, fixed
+    4 positioning property -> top, left, right, bottom
+    About Z-Index -->
+    <h3>CSS Position</h3>
+
+    <div class="image-container">
+        <div class="box avatar"><img src="images/avatar.avif" alt=""></div>
+        <div class="box laravel"><img src="images/laravel.svg" alt=""></div>
+        <div class="box php"><img src="images/icons8-php-64.png" alt=""></div>
+
+        <div class="damy"></div>
+        <div class="damy"></div>
+        <div class="damy"></div>
+        <div class="damy"></div>
+        <div class="damy"></div>
+        <div class="damy"></div>
+        <div class="damy"></div>
+        <div class="damy"></div>
+        <div class="damy"></div>
+        <div class="damy"></div>
+    </div>
+    <div class="bamy"></div>
+    <div class="bamy"></div>
+    <div class="bamy"></div>
+    <div class="bamy"></div>
+    <div class="bamy"></div>
+</body>
+</html>

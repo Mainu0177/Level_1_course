@@ -1,0 +1,38 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <style>
+        img{
+            width: 100px;
+            position: relative;
+            left: 100px;
+        }
+        .box{
+            position: relative;
+        }
+        .avatar{
+            top: 10px;
+            z-index: 1;
+        }
+        
+        .laravel{
+            top: -50px;
+        }
+        .php{
+            top: -100px;
+            z-index: -1;
+        }
+
+    </style>
+</head>
+<body>
+    <div class="image-container">
+        <div class="box avatar"><img src="images/avatar.avif" alt=""></div>
+        <div class="box laravel"><img src="images/laravel.svg" alt=""></div>
+        <div class="box php"><img src="images/icons8-php-64.png" alt=""></div>
+    </div>
+</body>
+</html>
