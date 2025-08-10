@@ -1,0 +1,74 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Form</title>
+    <style>
+        nav a{
+            text-decoration: none;
+            color: black;
+        }
+        nav{
+            display: flex;
+            justify-content: space-between;
+            background-color: bisque;
+            padding: 20px;
+        }
+        .nab-bar{
+            display: flex;
+            gap: 25px;
+            /* border: 2px solid blue; */
+
+        }
+        .nab-container{
+            /* border: 2px solid black; */
+            display: flex;
+            align-items: center;
+            justify-content: flex-end;
+            width: 90%;
+
+
+        }
+        .login-form{
+            display: flex;
+            flex-direction: column;
+            border: 2px solid blueviolet;
+            width: 50%;
+        }
+        .login-form input{
+            margin-top: 10px;
+            padding: 10px;
+        }
+        .container{
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            border: 2px solid burlywood;
+            height: 90vh;
+        }
+    </style>
+</head>
+<body>
+    <nav>
+        <div class="nab-container">
+            <div class="nab-bar">
+                <a href="">Home</a>
+                <a href="">Profile</a>
+                <a href="">Blog</a>
+                <a href="">About</a>
+            </div>
+        </div>
+        <a href="">Login</a>
+    </nav>
+
+    <section class="container">
+        <form class="login-form">
+            <h3>Please Login</h3>
+            <input type="email" placeholder="Enter your email">
+            <input type="password" placeholder="Enter your password">
+            <input type="submit">
+        </form>
+    </section>
+</body>
+</html>
